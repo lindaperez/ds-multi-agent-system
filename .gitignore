@@ -1,0 +1,6 @@
+# generated
+outputs/
+.venv/
+__pycache__/
+*.pyc
+data/dataset.csv

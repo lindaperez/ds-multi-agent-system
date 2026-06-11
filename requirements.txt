@@ -1,0 +1,15 @@
+# Core orchestration
+crewai>=0.70.0
+
+# Data / ML stack
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# CrewAI uses an LLM backend; set the matching API key in your environment.
+# (OPENAI_API_KEY by default, or configure another provider per CrewAI docs.)
